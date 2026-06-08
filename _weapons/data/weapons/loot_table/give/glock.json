@@ -1,0 +1,53 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "conditions": [],
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": {
+                "isWeapon": true,
+                "weapon": {"id": 1}
+              }
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:swing_animation": {"type": "none"},
+                "minecraft:item_model": "weapons:pistol/glock",
+                "minecraft:piercing_weapon": {
+                  "deals_knockback": false,
+                  "dismounts": false
+                },
+                "minecraft:enchantments": {"weapons:lc": 1},
+                "minecraft:food": {
+                  "nutrition": 0,
+                  "saturation": 0,
+                  "can_always_eat": true
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 9999999,
+                  "has_consume_particles": false
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_model_data",
+              "strings": {
+                "values": [
+                  "equip"
+                ],
+                "mode": "replace_all"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

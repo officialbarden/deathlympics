@@ -1,0 +1,8 @@
+{
+    "pack": {
+        "description": "PREDATOR - Weapons/Items",
+        "max_format": 999,
+        "min_format": 75,
+        "pack_format": 75
+    }
+}

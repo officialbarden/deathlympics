@@ -1,0 +1,1 @@
+function vm:animations/play {args:{'animation': 'equip', 'frame': 0}}
